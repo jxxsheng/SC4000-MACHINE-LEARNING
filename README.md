@@ -1,7 +1,7 @@
 # SC4000 – Machine Learning
 
-This repository contains projects completed as part of the coursework for **SC4000 Machine Learning** at 
-**Nanyang Technological University (NTU)**. We select the Linking Writing Processes to Writing Quality for our Kaggle Competition.
+This repository contains the project completed as part of the coursework for **SC4000 Machine Learning** at 
+**Nanyang Technological University (NTU)**. We chose to work on *Linking Writing Processes to Writing Quality* for the Kaggle Competition.
 
 ## Usage Guidelines
 
